@@ -15,6 +15,8 @@
             <tr>
                 <th>Order ID</th>
                 <th>Date</th>
+                <th>Table</th>
+                <th>Items</th>
                 <th>Amount</th>
                 <th>Status</th>
             </tr>
@@ -26,16 +28,29 @@
                 {
                     <tr>
                         <td>#@order.OrderId</td>
-                        <td>@order.OrderDate.ToString("g")</td>
+                        <td>@order.OrderDate.ToLocalTime().ToString("g")</td>
+                        <td>@(order.Table?.TableNumber ?? "N/A")</td>
+                        <td>
+                            @if (order.OrderItems != null && order.OrderItems.Any())
+                            {
+                                @string.Join(", ", order.OrderItems.Select(i => $"{i.MenuItem?.Name ?? $"Item #{i.MenuItemId}"} x{i.Quantity}"))
+                            }
+                            else
+                            {
+                                <span class="text-muted">-</span>
+                            }
+                        </td>
                         <td>$@order.TotalAmount.ToString("F2")</td>
-                        <td><span class="badge bg-info">@order.Status</span></td>
+                        <td><span class="badge bg-info text-dark">@order.Status</span></td>
                     </tr>
                 }
             }
             else
             {
                 <tr>
-                    <td colspan="4" class="text-center text-muted py-3">No food orders found.</td>
+                    <td colspan="6" class="text-center text-muted py-3">
+                        No food orders found. <a asp-page="/Customer/Menu">Browse Menu</a>
+                    </td>
                 </tr>
             }
         </tbody>

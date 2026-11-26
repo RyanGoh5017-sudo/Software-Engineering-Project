@@ -1,5 +1,4 @@
-﻿using RestuarantOrderSystem.Models;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
@@ -21,12 +20,11 @@ namespace RestuarantOrderSystem.Models
         [Key]
         public int OrderId { get; set; }
 
-        // Made nullable to support guest checkout without mandatory customer login
-        public int? UserId { get; set; }
-        public ApplicationUser? User { get; set; }
+        public int UserId { get; set; }
+        public ApplicationUser User { get; set; }
 
-        public int? TableId { get; set; }
-        public RestaurantTable? Table { get; set; }
+        public int TableId { get; set; }
+        public RestaurantTable Table { get; set; }
 
         public DateTime OrderDate { get; set; } = DateTime.UtcNow;
 
@@ -37,6 +35,6 @@ namespace RestuarantOrderSystem.Models
         public decimal TotalAmount { get; set; }
 
         public ICollection<OrderItem> OrderItems { get; set; } = new List<OrderItem>();
-        public Payment? Payment { get; set; }
+        public Payment Payment { get; set; }
     }
 }

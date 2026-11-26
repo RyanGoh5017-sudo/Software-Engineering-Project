@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
 using RestuarantOrderSystem.Data;
@@ -21,15 +22,19 @@ namespace RestuarantOrderSystem.Pages.Customer
         public List<Order> Orders { get; set; } = new();
         public List<Reservation> Reservations { get; set; } = new();
 
-        public async Task OnGetAsync()
+        public async Task<IActionResult> OnGetAsync()
         {
             var userIdClaim = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            if (userIdClaim == null) return;
+            if (string.IsNullOrEmpty(userIdClaim) || !int.TryParse(userIdClaim, out int userId))
+            {
+                return RedirectToPage("/Customer/Login");
+            }
 
-            int userId = int.Parse(userIdClaim);
-
-            // Fetch food orders
+            // Fetch food orders for the signed-in customer
             Orders = await _context.Orders
+                .Include(o => o.Table)
+                .Include(o => o.OrderItems)
+                    .ThenInclude(oi => oi.MenuItem)
                 .Where(o => o.UserId == userId)
                 .OrderByDescending(o => o.OrderDate)
                 .ToListAsync();
@@ -40,6 +45,8 @@ namespace RestuarantOrderSystem.Pages.Customer
                 .Where(r => r.UserId == userId)
                 .OrderByDescending(r => r.ReservationDate)
                 .ToListAsync();
+
+            return Page();
         }
     }
 }

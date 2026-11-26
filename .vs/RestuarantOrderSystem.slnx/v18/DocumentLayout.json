@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\sqlquery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\sqlquery3.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\cart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\cart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\cart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\cart.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -39,16 +51,8 @@
       "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|solutionrelative:restuarantordersystem\\pages\\customer\\orders.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D52F437-99F3-740E-8A10-1CE612BC5F72}|RestuarantOrderSystem\\RestuarantOrderSystem.csproj|c:\\users\\restlessrex\\source\\repos\\restuarantordersystem\\restuarantordersystem\\pages\\customer\\reservations.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -310,23 +314,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Index.cshtml",
-              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-29T11:02:14.775Z"
+              "DocumentIndex": 2,
+              "Title": "SQLQuery3.sql",
+              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\SQLQuery3.sql",
+              "RelativeDocumentMoniker": "RestuarantOrderSystem\\SQLQuery3.sql",
+              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\SQLQuery3.sql",
+              "RelativeToolTip": "RestuarantOrderSystem\\SQLQuery3.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-24T06:42:38.54Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Index.cshtml.cs",
@@ -338,7 +341,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Menu.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Menu.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Menu.cshtml",
@@ -350,7 +353,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Menu.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Menu.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Menu.cshtml.cs",
@@ -362,20 +365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Cart.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
-              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
-              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
-              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAcwGsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T05:55:06.944Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "MenuItem.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\MenuItem.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\MenuItem.cs",
@@ -383,12 +373,11 @@
               "RelativeToolTip": "RestuarantOrderSystem\\Models\\MenuItem.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T09:26:29.123Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T09:26:29.123Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Program.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Program.cs",
@@ -396,12 +385,11 @@
               "RelativeToolTip": "RestuarantOrderSystem\\Program.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAUwF4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T11:29:14.47Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-30T11:29:14.47Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Shared\\_Layout.cshtml",
@@ -409,25 +397,72 @@
               "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAGQAAAAAAAAAAAAAAHkAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-31T10:37:22.588Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-31T10:37:22.588Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Orders.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
+              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
+              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
+              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA2wDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T09:27:45.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
+              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
+              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-31T09:27:02.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cart.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
+              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
+              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
+              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAcwJAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T05:55:06.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Index.cshtml",
+              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-29T11:02:14.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Order.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\Order.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\Order.cs",
               "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\Order.cs",
               "RelativeToolTip": "RestuarantOrderSystem\\Models\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCEAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T09:29:48.395Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T09:29:48.395Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Reservation.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\Reservation.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\Reservation.cs",
@@ -439,31 +474,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Orders.cshtml",
-              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
-              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
-              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
-              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-31T09:27:02.948Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Orders.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
-              "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
-              "ToolTip": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
-              "RelativeToolTip": "RestuarantOrderSystem\\Pages\\Customer\\Orders.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T09:27:45.393Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Reservations.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Reservations.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Reservations.cshtml.cs",
@@ -475,7 +486,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "MenuManagement.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\MenuManagement.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\MenuManagement.cshtml.cs",
@@ -487,7 +498,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "MenuManagement.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\MenuManagement.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\MenuManagement.cshtml",
@@ -499,7 +510,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Announcements.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Announcements.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Announcements.cshtml",
@@ -511,7 +522,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Dashboard.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Dashboard.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Dashboard.cshtml.cs",
@@ -523,7 +534,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Data\\ApplicationDbContext.cs",
@@ -535,7 +546,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Orders.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Orders.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Orders.cshtml",
@@ -547,7 +558,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "ExportReport.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\ExportReport.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\ExportReport.cshtml.cs",
@@ -559,7 +570,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "Reports.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Reports.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Reports.cshtml.cs",
@@ -571,7 +582,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\_ViewImports.cshtml",
@@ -583,7 +594,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\_ViewStart.cshtml",
@@ -595,7 +606,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 73,
               "Title": "20261031103240_FullDatabaseSetup.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Migrations\\20261031103240_FullDatabaseSetup.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Migrations\\20261031103240_FullDatabaseSetup.cs",
@@ -607,7 +618,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Payment.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\Payment.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\Payment.cs",
@@ -619,7 +630,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "SystemAnnouncement.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\SystemAnnouncement.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\SystemAnnouncement.cs",
@@ -631,7 +642,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Feedback.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\Feedback.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\Feedback.cs",
@@ -643,7 +654,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "PdfReportService.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Services\\PdfReportService.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Services\\PdfReportService.cs",
@@ -655,7 +666,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "Feedback.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Feedback.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Feedback.cshtml.cs",
@@ -667,7 +678,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 74,
               "Title": "20261031095226_InitialFullCreate.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Migrations\\20261031095226_InitialFullCreate.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Migrations\\20261031095226_InitialFullCreate.cs",
@@ -679,7 +690,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 75,
               "Title": "20261031100102_InitialFullCreateNew.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Migrations\\20261031100102_InitialFullCreateNew.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Migrations\\20261031100102_InitialFullCreateNew.cs",
@@ -691,7 +702,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "Feedback.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Feedback.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Feedback.cshtml",
@@ -703,7 +714,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "Notifications.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Notifications.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Notifications.cshtml.cs",
@@ -715,7 +726,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "Notifications.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Notifications.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Notifications.cshtml",
@@ -727,7 +738,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Profile.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Profile.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Profile.cshtml.cs",
@@ -739,7 +750,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Profile.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Profile.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Profile.cshtml",
@@ -751,7 +762,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "Login.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Login.cshtml.cs",
@@ -763,7 +774,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\appsettings.json",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\appsettings.json",
@@ -775,7 +786,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "RestaurantInfo.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\RestaurantInfo.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\RestaurantInfo.cs",
@@ -787,7 +798,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Reservations.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Reservations.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Reservations.cshtml",
@@ -799,7 +810,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "Dashboard.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Dashboard.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Dashboard.cshtml.cs",
@@ -811,7 +822,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "Dashboard.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Dashboard.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Dashboard.cshtml",
@@ -823,7 +834,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Register.cshtml.cs",
@@ -835,7 +846,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "Cart.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Cart.cshtml",
@@ -847,7 +858,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "Dashboard.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Dashboard.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Dashboard.cshtml",
@@ -859,7 +870,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "MenuCategory.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\MenuCategory.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\MenuCategory.cs",
@@ -871,7 +882,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "ExportReport.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\ExportReport.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\ExportReport.cshtml",
@@ -883,7 +894,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "Login.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Login.cshtml.cs",
@@ -895,7 +906,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Login.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Login.cshtml",
@@ -907,7 +918,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Customer\\Register.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Customer\\Register.cshtml",
@@ -919,7 +930,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "Profile.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Profile.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Profile.cshtml.cs",
@@ -931,7 +942,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 49,
               "Title": "Profile.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Profile.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Profile.cshtml",
@@ -943,7 +954,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 52,
               "Title": "Orders.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Orders.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Orders.cshtml.cs",
@@ -955,7 +966,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 51,
               "Title": "Billing.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Billing.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Billing.cshtml.cs",
@@ -967,7 +978,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 50,
               "Title": "Billing.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Billing.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Billing.cshtml",
@@ -979,7 +990,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 53,
               "Title": "Reservations.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Reservations.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Reservations.cshtml.cs",
@@ -991,7 +1002,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "Reservations.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Reservations.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Reservations.cshtml",
@@ -1003,7 +1014,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "Dashboard.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Dashboard.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Dashboard.cshtml.cs",
@@ -1015,7 +1026,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "Dashboard.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Dashboard.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Dashboard.cshtml",
@@ -1027,7 +1038,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 57,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Staff\\Login.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Staff\\Login.cshtml",
@@ -1039,7 +1050,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 58,
               "Title": "Profile.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Profile.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Profile.cshtml.cs",
@@ -1051,7 +1062,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 59,
               "Title": "Profile.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Profile.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Profile.cshtml",
@@ -1063,7 +1074,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 60,
               "Title": "Reports.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Reports.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Reports.cshtml",
@@ -1075,7 +1086,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "Announcements.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Announcements.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Announcements.cshtml.cs",
@@ -1087,7 +1098,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 62,
               "Title": "RestaurantSettings.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\RestaurantSettings.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\RestaurantSettings.cshtml.cs",
@@ -1099,7 +1110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 63,
               "Title": "RestaurantSettings.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\RestaurantSettings.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\RestaurantSettings.cshtml",
@@ -1111,7 +1122,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 64,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Login.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Login.cshtml",
@@ -1123,7 +1134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 65,
               "Title": "UserManagement.cshtml",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\UserManagement.cshtml",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\UserManagement.cshtml",
@@ -1135,7 +1146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 66,
               "Title": "RecommendationService.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Services\\RecommendationService.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Services\\RecommendationService.cs",
@@ -1147,7 +1158,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 67,
               "Title": "UserManagement.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\UserManagement.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\UserManagement.cshtml.cs",
@@ -1159,7 +1170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 68,
               "Title": "Login.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Pages\\Admin\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Pages\\Admin\\Login.cshtml.cs",
@@ -1171,7 +1182,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 69,
               "Title": "CartService.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Services\\CartService.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Services\\CartService.cs",
@@ -1183,7 +1194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 70,
               "Title": "OrderItem.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\OrderItem.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\OrderItem.cs",
@@ -1195,7 +1206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 71,
               "Title": "RestaurantTable.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\RestaurantTable.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\RestaurantTable.cs",
@@ -1207,7 +1218,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 72,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\Users\\RestlessRex\\source\\repos\\RestuarantOrderSystem\\RestuarantOrderSystem\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "RestuarantOrderSystem\\Models\\ApplicationUser.cs",

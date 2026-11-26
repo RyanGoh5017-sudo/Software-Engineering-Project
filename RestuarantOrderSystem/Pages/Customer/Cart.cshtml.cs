@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.EntityFrameworkCore;
 using RestuarantOrderSystem.Data;
 using RestuarantOrderSystem.Models;
 using RestuarantOrderSystem.Services;
@@ -7,6 +8,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Security.Claims;
+using System.Text.Json;
 using System.Threading.Tasks;
 
 namespace RestuarantOrderSystem.Pages.Customer
@@ -14,6 +16,7 @@ namespace RestuarantOrderSystem.Pages.Customer
     public class CartModel : PageModel
     {
         private readonly ApplicationDbContext _context;
+        private const string CartSessionKey = "Cart"; // Change to match the key used in GetCart()
 
         public CartModel(ApplicationDbContext context)
         {
@@ -28,17 +31,22 @@ namespace RestuarantOrderSystem.Pages.Customer
 
         public void OnGet()
         {
-            CartItems = HttpContext.Session.GetCart();
+            LoadCart();
+        }
 
-            // Safeguard against negative prices or quantities in session
-            foreach (var item in CartItems)
+        public IActionResult OnPostRemove(int menuItemId)
+        {
+            var cart = HttpContext.Session.GetCart();
+            var itemToRemove = cart.FirstOrDefault(c => c.MenuItemId == menuItemId);
+
+            if (itemToRemove != null)
             {
-                item.Price = Math.Max(0, item.Price);
-                item.Quantity = Math.Max(1, item.Quantity);
+                cart.Remove(itemToRemove);
+                HttpContext.Session.SetString(CartSessionKey, JsonSerializer.Serialize(cart));
             }
 
-            // Calculate total with negative-value protection
-            TotalAmount = Math.Max(0, CartItems.Sum(c => c.Price * c.Quantity));
+            LoadCart();
+            return RedirectToPage();
         }
 
         public async Task<IActionResult> OnPostCheckoutAsync()
@@ -53,19 +61,47 @@ namespace RestuarantOrderSystem.Pages.Customer
                 item.Quantity = Math.Max(1, item.Quantity);
             }
 
-            // Check if user is logged in (Nullable for Guest Checkout support)
-            int? userId = null;
+            bool isLoggedIn = false;
+            int userId = 0;
             var userIdClaim = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            if (userIdClaim != null && int.TryParse(userIdClaim, out int parsedUserId))
+            if (!string.IsNullOrEmpty(userIdClaim) && int.TryParse(userIdClaim, out int parsedUserId) && parsedUserId > 0)
             {
                 userId = parsedUserId;
+                isLoggedIn = true;
+            }
+            else
+            {
+                var fallbackUser = await _context.Users
+                    .OrderBy(u => u.UserId)
+                    .FirstOrDefaultAsync();
+
+                if (fallbackUser == null)
+                {
+                    ModelState.AddModelError(string.Empty, "No valid user account exists to associate with this order.");
+                    TotalAmount = Math.Max(0, CartItems.Sum(c => c.Price * c.Quantity));
+                    return Page();
+                }
+
+                userId = fallbackUser.UserId;
+            }
+
+            var defaultTable = await _context.Tables
+                .OrderBy(t => t.TableId)
+                .FirstOrDefaultAsync();
+
+            if (defaultTable == null)
+            {
+                ModelState.AddModelError(string.Empty, "No restaurant table is available to assign to this order.");
+                TotalAmount = Math.Max(0, CartItems.Sum(c => c.Price * c.Quantity));
+                return Page();
             }
 
             decimal finalTotal = Math.Max(0, CartItems.Sum(c => c.Price * c.Quantity));
 
             var order = new Order
             {
-                UserId = userId, // Attached if logged in, null if checking out as guest
+                UserId = userId,
+                TableId = defaultTable.TableId,
                 TotalAmount = finalTotal,
                 Status = OrderStatus.Pending,
                 OrderDate = DateTime.UtcNow
@@ -96,13 +132,27 @@ namespace RestuarantOrderSystem.Pages.Customer
 
             HttpContext.Session.ClearCart();
 
-            // Redirect registered members to order history; guests directly to menu or confirmation
-            if (userId.HasValue)
+            if (isLoggedIn)
             {
                 return RedirectToPage("/Customer/Orders");
             }
 
             return RedirectToPage("/Customer/Menu");
+        }
+
+        private void LoadCart()
+        {
+            CartItems = HttpContext.Session.GetCart();
+
+            // Safeguard against negative prices or quantities in session
+            foreach (var item in CartItems)
+            {
+                item.Price = Math.Max(0, item.Price);
+                item.Quantity = Math.Max(1, item.Quantity);
+            }
+
+            // Calculate total with negative-value protection
+            TotalAmount = Math.Max(0, CartItems.Sum(c => c.Price * c.Quantity));
         }
     }
 }
